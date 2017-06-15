@@ -12,6 +12,6 @@ http://jm.taobao.org/
 3. 数据库访问： mybatis。
 4. MVC   SPring mvc。 
 5. 分布式服务框架：  dubbo
-6. JMS : 
+6. JMS : ActiveMQ
 7. netty 高并发高性能io 框架 
 
