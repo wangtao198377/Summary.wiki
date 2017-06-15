@@ -20,5 +20,5 @@ http://jm.taobao.org/
 
 
 暂时先了解：
-ActiveMQ  springBoot  netty  Lucene  
+ springBoot ActiveMQ  netty  Lucene  
 
