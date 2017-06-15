@@ -14,4 +14,5 @@ http://jm.taobao.org/
 5. 分布式服务框架：  dubbo
 6. JMS : ActiveMQ
 7. netty 高并发高性能io 框架 
+8. 代码生成框架 
 
