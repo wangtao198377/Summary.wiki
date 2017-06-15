@@ -17,3 +17,7 @@ http://jm.taobao.org/
 8. 代码生成框架 
 9. 搜索引擎 Apache Lucene 
 
+
+暂时先了解：
+ActiveMQ   netty  Lucene  
+
